@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 198" width="840" height="198" role="img" aria-label="GitHub Overview and Language Breakdown">
+  <defs>
+    <clipPath id="bar-clip-light">
+      <rect x="450" y="72" width="362" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <!-- Left panel: GitHub Overview -->
+  <rect x="0.5" y="0.5" width="412" height="197" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">GitHub Overview</text>
+  <text x="386" y="34" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">@vishnuN7 · 0 followers</text>
+  <line x1="28" y1="48" x2="386" y2="48" stroke="#d0d7de" stroke-width="1" />
+  
+    <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">3</text>
+    <text x="28" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Repositories</text>
+    <text x="222" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">7+</text>
+    <text x="222" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Contributions (1y)</text>
+    <text x="28" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">0</text>
+    <text x="28" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Total Stars</text>
+    <text x="222" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">2024</text>
+    <text x="222" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Active Since</text>
+
+  <!-- Right panel: Language Breakdown -->
+  <rect x="424.5" y="0.5" width="415" height="197" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="450" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Codebase Languages</text>
+  <text x="812" y="34" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">by repo bytes</text>
+  <line x1="450" y1="48" x2="812" y2="48" stroke="#d0d7de" stroke-width="1" />
+
+  <rect x="450" y="72" width="362" height="10" rx="5" fill="#eaeef2" />
+  <g clip-path="url(#bar-clip-light)">
+    <rect x="450.0" y="72" width="287.1" height="10" fill="#e34c26" />
+      <rect x="737.1" y="72" width="61.4" height="10" fill="#f1e05a" />
+      <rect x="798.5" y="72" width="10.4" height="10" fill="#563d7c" />
+      <rect x="808.9" y="72" width="3.1" height="10" fill="#3572A5" />
+  </g>
+  
+    <circle cx="455" cy="108" r="4.5" fill="#e34c26" />
+    <text x="466" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">HTML</text>
+    <text x="618" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">79.3%</text>
+    <circle cx="639" cy="108" r="4.5" fill="#f1e05a" />
+    <text x="650" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">JavaScript</text>
+    <text x="802" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">17.0%</text>
+    <circle cx="455" cy="134" r="4.5" fill="#563d7c" />
+    <text x="466" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">CSS</text>
+    <text x="618" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">2.9%</text>
+    <circle cx="639" cy="134" r="4.5" fill="#3572A5" />
+    <text x="650" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Python</text>
+    <text x="802" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">0.9%</text>
+    <circle cx="455" cy="160" r="4.5" fill="#89e051" />
+    <text x="466" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Shell</text>
+    <text x="618" y="164" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">0.0%</text>
+    <circle cx="639" cy="160" r="4.5" fill="#384d54" />
+    <text x="650" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Dockerfile</text>
+    <text x="802" y="164" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">0.0%</text>
+</svg>

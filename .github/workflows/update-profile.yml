@@ -1,8 +1,7 @@
-name: Update Profile Activity & Quote
+name: Update Profile Stats & Activity
 
 on:
   schedule:
-    # Runs every 6 hours
     - cron: "0 */6 * * *"
   workflow_dispatch:
 
@@ -10,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  update-readme:
+  update-profile:
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -23,20 +22,20 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Update README activity & daily thought
+      - name: Regenerate SVG cards and activity feed
         run: node .github/scripts/update-profile.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit updated README if changed
+      - name: Commit updated files if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "chore: refresh GitHub profile activity"
+          git add README.md .github/assets
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub profile stats and activity"
             git push
           else
-            echo "No changes to README.md"
+            echo "No changes to commit"
           fi
