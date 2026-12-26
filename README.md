@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://vishnu.me">
+<a href="https://vishnunportfolio.netlify.app/vishnu.html">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishnuN7/vishnuN7/main/.github/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishnuN7/vishnuN7/main/.github/assets/hero-light.svg" />
@@ -10,7 +10,7 @@
 
 <br />
 
-<a href="https://vishnu.me"><img src="https://img.shields.io/badge/vishnu.me-0D1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://vishnunportfolio.netlify.app/vishnu.html"><img src="https://img.shields.io/badge/vishnu.me-0D1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/vishnunishad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:Vishnunishad153@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=vishnuN7&label=Views&color=1F6FEB&style=flat-square" alt="Profile views" />
