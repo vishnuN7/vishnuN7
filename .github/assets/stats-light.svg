@@ -13,7 +13,7 @@
   
     <text x="28" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">3</text>
     <text x="28" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Repositories</text>
-    <text x="222" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">56</text>
+    <text x="222" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">58</text>
     <text x="222" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Contributions (1y)</text>
     <text x="28" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2328">0</text>
     <text x="28" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#656d76">Total Stars</text>
@@ -28,21 +28,21 @@
 
   <rect x="450" y="72" width="362" height="10" rx="5" fill="#eaeef2" />
   <g clip-path="url(#bar-clip-light)">
-    <rect x="450.0" y="72" width="287.1" height="10" fill="#e34c26" />
-      <rect x="737.1" y="72" width="61.4" height="10" fill="#f1e05a" />
-      <rect x="798.5" y="72" width="10.4" height="10" fill="#663399" />
+    <rect x="450.0" y="72" width="286.3" height="10" fill="#e34c26" />
+      <rect x="736.3" y="72" width="62.3" height="10" fill="#f1e05a" />
+      <rect x="798.6" y="72" width="10.3" height="10" fill="#663399" />
       <rect x="808.9" y="72" width="3.1" height="10" fill="#3572A5" />
   </g>
   
     <circle cx="455" cy="108" r="4.5" fill="#e34c26" />
     <text x="466" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">HTML</text>
-    <text x="618" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">79.3%</text>
+    <text x="618" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">79.1%</text>
     <circle cx="639" cy="108" r="4.5" fill="#f1e05a" />
     <text x="650" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">JavaScript</text>
-    <text x="802" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">17.0%</text>
+    <text x="802" y="112" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">17.2%</text>
     <circle cx="455" cy="134" r="4.5" fill="#663399" />
     <text x="466" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">CSS</text>
-    <text x="618" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">2.9%</text>
+    <text x="618" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">2.8%</text>
     <circle cx="639" cy="134" r="4.5" fill="#3572A5" />
     <text x="650" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Python</text>
     <text x="802" y="138" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#656d76">0.9%</text>
